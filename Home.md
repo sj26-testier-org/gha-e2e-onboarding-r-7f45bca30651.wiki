@@ -1,1 +1,1 @@
-Public-safe wiki source marker r-7f45bca30651: WIKI-ALPHA, deliberately not repository default code.
+Public-safe wiki marker r-7f45bca30651: WIKI-BETA, changed after default branch switched; wiki revision must not become checkout SHA.
